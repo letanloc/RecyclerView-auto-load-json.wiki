@@ -1,0 +1,1 @@
+# Welcome to the RecyclerView-auto-load-json wiki!* hello
